@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* background-color: aqua; */
+}
+#form{
+    padding: 0 12px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+input, select{
+    margin-bottom: 8px;
+    border: 0.01px solid black;
+}
+input[type="submit"]{
+    margin-left: 55px;
+    padding: 2px;
+}

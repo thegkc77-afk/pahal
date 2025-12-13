@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pahal</title>
+    <link rel="stylesheet" href="./userinput.css"/>
+</head>
+<body>
+    <div class="formbox">
+        <form id="form">
+
+            <span>
+                <label>Upload your photo:</label>
+            </span>
+            <span>
+                <input type="file" accept="image/png, .jpg" capture="user">
+            </span>
+            <span>
+                <label for="height">
+                    Enter your height:
+                </label>
+            </span>
+            <span>
+                <input type="text" id="userheight" name="userheight" placeholder="Enter your height here!">
+            </span>
+
+
+            <span>
+                <label for="bodytype">
+                    What is your body type:
+                </label>
+            </span>
+
+            <span>
+                <select id="bodytype" name="bodytype">
+                    <option >Please select an option</option>
+                    <option >edit the name</option>
+                    <option >edit the car</option>
+                    <option >edit the place</option>
+                </select>
+            </span>
+            
+            <span>
+                <label for="skintype">
+                    What is your skin type:
+                </label>
+            </span>
+
+            <span>
+                <select id="skintype" name="skintype">
+                    <option >Please select an option</option>
+                    <option >write skin type</option>
+                    <option >write skin tpye2</option>
+                    <option >write skin type3</option> 
+                <!-- you can more option here and above too!-->
+                </select>
+            </span>
+
+
+            <span>
+                <label for="height">
+                    Enter your age:
+                </label>
+            </span>
+            <span>
+                <input type="number" id="userage" name="userage" placeholder="Enter your age here!">
+            </span>
+
+
+            <span>
+                <input type="submit" value="Submit">
+            </span>
+
+        </form>
+    </div>
+
+    <script src="./userinput.js">
+        
+    </script>
+</body>
+</html>
